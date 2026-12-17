@@ -1,0 +1,1 @@
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;color:#17233b}header,main{width:min(1100px,92vw);margin:auto;padding:1rem}nav{display:flex;gap:1rem;flex-wrap:wrap}#records{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
